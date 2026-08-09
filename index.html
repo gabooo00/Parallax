@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NexusTech: tienda de tecnología y productos gaming.">
+  <meta name="author" content="Programación Web - Unitrópico">
+  <title>NexusTech | Tu tienda de tecnología</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="cabecera-sitio">
+    <nav class="navbar" aria-label="Navegación principal">
+      <a href="#inicio" class="logo">Nexus<span>Tech</span></a>
+      <ul class="menu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#catalogo">Catálogo</a></li>
+        <li><a href="#ofertas">Ofertas</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio" aria-labelledby="titulo-hero">
+      <div class="capa capa-fondo" data-velocidad="0.10" aria-hidden="true"></div>
+      <div class="capa capa-resplandor" data-velocidad="0.25" aria-hidden="true"></div>
+      <div class="capa capa-circuito" data-velocidad="0.45" aria-hidden="true"></div>
+      <div class="capa capa-producto" data-velocidad="0.70" aria-hidden="true">
+        <div class="producto-hero">🎧</div>
+      </div>
+      <div class="capa capa-smartwatch" data-velocidad="0.82" aria-hidden="true">
+        <div class="reloj">⌚</div>
+      </div>
+      <div class="capa capa-oferta" data-velocidad="0.95" aria-hidden="true">
+        <span class="badge-oferta">-30% HOY</span>
+      </div>
+
+      <div class="hero-titulo">
+        <p class="eyebrow">TECNOLOGÍA • GAMING • INNOVACIÓN</p>
+        <h1 id="titulo-hero">NexusTech</h1>
+        <p>La mejor tecnología, al mejor precio.</p>
+        <a class="btn-comprar" href="#catalogo">Ver catálogo</a>
+      </div>
+    </section>
+
+    <section class="catalogo" id="catalogo" aria-labelledby="titulo-catalogo">
+      <div class="seccion-encabezado">
+        <p class="eyebrow">NUESTROS PRODUCTOS</p>
+        <h2 id="titulo-catalogo">Tecnología para todos</h2>
+      </div>
+
+      <div class="productos">
+        <article class="tarjeta">
+          <div class="icono-producto">🎧</div>
+          <h3>Audífonos Pro X</h3>
+          <p>Sonido inmersivo y cancelación de ruido.</p>
+          <strong>$249.900</strong>
+          <button type="button">Comprar</button>
+        </article>
+
+        <article class="tarjeta">
+          <div class="icono-producto">⌚</div>
+          <h3>Smartwatch Neo</h3>
+          <p>Tu actividad y notificaciones en tu muñeca.</p>
+          <strong>$319.900</strong>
+          <button type="button">Comprar</button>
+        </article>
+
+        <article class="tarjeta">
+          <div class="icono-producto">⌨️</div>
+          <h3>Teclado Gaming RGB</h3>
+          <p>Respuesta rápida para tus mejores partidas.</p>
+          <strong>$189.900</strong>
+          <button type="button">Comprar</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="parallax-css" id="ofertas" aria-labelledby="titulo-ofertas">
+      <div class="oferta-contenido">
+        <p class="eyebrow">OFERTA ESPECIAL</p>
+        <h2 id="titulo-ofertas">Sube de nivel tu setup</h2>
+        <p>Encuentra accesorios gaming con precios especiales por tiempo limitado.</p>
+        <a class="btn-comprar btn-claro" href="#catalogo">Explorar ofertas</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-sitio" id="contacto">
+    <div>
+      <strong>NexusTech</strong>
+      <p>Innovación que se adapta a ti.</p>
+    </div>
+    <div>
+      <p>Contacto: josegalindo.es@unitropico.edu.co</p>
+      <p>&copy; 2026 NexusTech. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="parallax.js"></script>
+</body>
+</html>
